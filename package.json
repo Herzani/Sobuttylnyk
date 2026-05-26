@@ -1,0 +1,43 @@
+{
+  "name": "sobuttylnyk",
+  "version": "1.0.0",
+  "description": "Social app for finding people to hang out - drinking, parties, picnics and more",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "eject": "expo eject",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.71.0",
+    "expo": "~48.0.0",
+    "expo-location": "~15.1.1",
+    "expo-constants": "~14.2.0",
+    "@react-navigation/native": "^6.1.0",
+    "@react-navigation/bottom-tabs": "^6.5.0",
+    "@react-navigation/stack": "^6.3.0",
+    "react-native-screens": "~3.20.0",
+    "react-native-safe-area-context": "4.4.1",
+    "react-native-gesture-handler": "~2.9.0",
+    "firebase": "^9.22.0",
+    "react-native-firebase": "^18.0.0",
+    "@react-native-firebase/app": "^18.0.0",
+    "@react-native-firebase/firestore": "^18.0.0",
+    "@react-native-firebase/auth": "^18.0.0",
+    "@react-native-firebase/database": "^18.0.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "jest": "^29.0.0",
+    "@testing-library/react-native": "^11.5.0"
+  },
+  "jest": {
+    "preset": "react-native"
+  },
+  "private": true
+}
